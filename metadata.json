@@ -1,0 +1,5 @@
+{
+  "name": "Image Ai",
+  "description": "An elite, production-grade AI Image Generation SaaS platform built with React and Tailwind CSS. It features user and admin dashboards, credit-based usage, and in-browser session management.",
+  "requestFramePermissions": []
+}
